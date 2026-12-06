@@ -27,7 +27,9 @@ Projenin yerel bir ortamda çalıştırılması için aşağıdaki adımları ta
    MONGODB_URI=yourMongoDbUri
    RAPIDAPI_KEY=yourRapidApiKey
    RAPIDAPI_HOST=moviesdatabase.p.rapidapi.com
-   JWT_SECRET=yourJwtSecretKey
+   OMDBAPI_KEY=yourOmdbApiKey
+   JWT_SECRET=useALongRandomSecret
+   CLIENT_ORIGIN=http://localhost:3000
 
 ### Kullanım
 

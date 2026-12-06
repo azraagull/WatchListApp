@@ -57,8 +57,7 @@ exports.getTvShows = async (req, res) => {
 exports.getTvShowDetails = async (req, res) => {
   try {
     const tvShows = await TvShow.find();
-    // const apiKey = 'e7c680bb91msh7cefc06feb84bf0p16346fjsn68ee6f3b768b';
-    const apiKey = "7dafd82";
+    const apiKey = process.env.OMDBAPI_KEY;
 
     let errorCount = 0; 
 //0-2500 arasına istek atıldı
@@ -67,7 +66,7 @@ exports.getTvShowDetails = async (req, res) => {
       const tvShowId = tvShows[i].imdbId; 
       const options = {
         method: "GET",
-        url: `http://www.omdbapi.com/?i=${tvShowId}&apikey=${apiKey}`,
+        url: `https://www.omdbapi.com/?i=${tvShowId}&apikey=${apiKey}`,
         // url: `https://moviesminidatabase.p.rapidapi.com/movie/id/${movieId}`,
         // headers: {
         //   'X-RapidAPI-Key': apiKey,
